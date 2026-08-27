@@ -369,6 +369,66 @@ status:"published",
 publishedAt:"2026-08-04",
 },
 
+{
+id:13,
+
+title:"Gejala PCV Valve Rusak",
+
+slug:"Gejala PCV Valve Rusak",
+
+excerpt:"Knalpot mulai mengeluarkan asap putih kebiruan? Oli terasa cepat berkurang? Atau idle mesin mulai tidak stabil? 👀",
+
+description:"Jangan langsung menyimpulkan mesin harus turun. Ada satu komponen kecil yang sering luput diperiksa: PCV Valve. Kalau PCV Valve mulai macet atau bermasalah, beberapa gejala bisa muncul.",
+
+categories: [
+    "Air Intake"
+],
+
+level:"Pemula",
+
+duration:"01:48",
+
+videoUrl:"https://www.youtube.com/embed/IIwfVzTk4CI",
+
+image:"/images/videos/thumbnails/013-gejala-pcv-rusak.webp",
+
+featured:true,
+
+status:"published",
+
+publishedAt:"2026-08-11",
+},
+
+{
+id:14,
+
+title:"Apa Itu Intake Manifold?",
+
+slug:"apa-itu-intake-manifold",
+
+excerpt:"Kelihatannya cuma seperti kumpulan pipa. Tapi kenapa bentuk Intake Manifold dibuat seperti itu? 🤔",
+
+description:"Intake manifold bukan sekadar jalur lewatnya udara. Setelah melewati throttle body, udara masuk ke manifold lalu didistribusikan melalui runner menuju masing-masing silinder. Bentuk dan desain jalurnya ikut memengaruhi bagaimana mesin menerima udara pada berbagai kondisi kerja.",
+
+categories: [
+    "Air Intake"
+],
+
+level:"Pemula",
+
+duration:"01:24",
+
+videoUrl:"https://www.youtube.com/embed/bn2ks3CZ2r8",
+
+image:"/images/videos/thumbnails/014-apa-itu-intake-manifold.webp",
+
+featured:true,
+
+status:"published",
+
+publishedAt:"2026-08-21",
+},
+
 ];
 
 export const videos = sortByPublishedDate(videoData);

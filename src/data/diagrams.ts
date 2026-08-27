@@ -325,9 +325,9 @@ const diagramData: Diagram[] = [
 
     level:"Pemula",
 
-    thumbnail:"/images/diagrams/thumbnails/T010-gejala-pcv-rusak.webp",
+    thumbnail:"/images/diagrams/thumbnails/T011-gejala-pcv-rusak.webp",
 
-    image:"/images/diagrams/pictures/P010-gejala-pcv-rusak.webp",
+    image:"/images/diagrams/pictures/P011-gejala-pcv-rusak.webp",
 
     featured:true,
 
@@ -336,6 +336,66 @@ const diagramData: Diagram[] = [
     publishedAt:"2026-08-06",
 
     diagramNumber:11,
+},
+
+{
+    id:12,
+
+    title:"Apa Itu Intake Manifold?",
+
+    slug:"apa-itu-intake-manifold",
+
+    excerpt:"🚨 Knalpot tidak berasap, tetapi mesin tetap terasa berat? Bisa jadi masalahnya ada di Intake Manifold.",
+
+    description:"Komponen ini bertugas mengatur dan menyalurkan udara ke setiap silinder mesin. Jika aliran udara terganggu, performa mesin juga bisa ikut menurun.",
+
+    categories: [
+        "Air Intake"
+    ],
+
+    level:"Pemula",
+
+    thumbnail:"/images/diagrams/thumbnails/T012-apa-itu-intake-manifold.webp",
+
+    image:"/images/diagrams/pictures/P012-apa-itu-intake-manifold.webp",
+
+    featured:true,
+
+    status:"published",
+
+    publishedAt:"2026-08-13",
+
+    diagramNumber:12,
+},
+
+{
+    id:13,
+
+    title:"Apa Itu Resonator Intake?",
+
+    slug:"apa-itu-resonator-intake",
+
+    excerpt:"Pernah melihat kotak atau ruang tambahan di jalur intake dan mengira itu hanya plastik kosong? 👀",
+
+    description:"Itulah resonator intake. Fungsinya bukan untuk menambah tenaga secara drastis, tetapi membantu meredam suara hisapan udara, mengurangi dengungan, dan membuat karakter intake lebih halus.",
+
+    categories: [
+        "Air Intake"
+    ],
+
+    level:"Pemula",
+
+    thumbnail:"/images/diagrams/thumbnails/T013-apa-itu-resonator-intake.webp",
+
+    image:"/images/diagrams/pictures/P013-apa-itu-resonator-intake.webp",
+
+    featured:true,
+
+    status:"published",
+
+    publishedAt:"2026-08-22",
+
+    diagramNumber:13,
 },
 
 ];
