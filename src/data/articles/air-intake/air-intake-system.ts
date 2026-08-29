@@ -86,70 +86,69 @@ export const airIntakeSystemArticle: Article = {
 // ISI ARTIKEL
 // =====================================================
 
-    body: `
+body: `
     <h2 id="ringkasan">Ringkasan</h2>
     <p>
-    Sistem Air Intake adalah jalur masuknya udara ke dalam mesin kendaraan. Udara yang masuk akan melewati beberapa komponen seperti filter udara, sensor MAF, sensor IAT, throttle body, hingga intake manifold sebelum akhirnya masuk ke ruang bakar. Setiap komponen memiliki fungsi yang saling berkaitan untuk memastikan proses pembakaran berlangsung efisien sehingga tenaga, konsumsi bahan bakar, dan emisi kendaraan tetap optimal.
-    </p>
+    Sistem Air Intake itu ibarat pintu utama udara ke mesin mobil. Begitu udara masuk, dia nggak langsung sampai ke ruang bakar. Pertama-tama, udara harus melewati filter udara, lalu mampir ke sensor MAF dan sensor IAT, terus lanjut ke throttle body, baru akhirnya masuk ke intake manifold sebelum berakhir di ruang bakar. Setiap komponen tadi punya tugas masing-masing, tapi mereka semua saling terhubung supaya pembakaran di mesin bisa berjalan dengan maksimal. Hasilnya? Tenaga mesin tetap oke, konsumsi bahan bakar irit, dan emisi nggak berlebihan.
+	</p>
 
     <h2 id="pendahuluan">Pendahuluan</h2>
 
     <p>
-    Mesin bensin maupun diesel membutuhkan tiga unsur utama agar dapat menghasilkan tenaga, yaitu udara, bahan bakar, dan sumber penyalaan atau tekanan kompresi. Dari ketiga unsur tersebut, udara merupakan komponen pertama yang memasuki mesin melalui sebuah rangkaian yang dikenal sebagai <em>Air Intake System</em>.
+    Baik mesin bensin ataupun diesel, semuanya butuh tiga hal utama biar bisa nyala dan menghasilkan tenaga: udara, bahan bakar, dan satu lagi, entah itu api dari busi atau tekanan kompresi. Dari tiga unsur itu, udara jadi yang paling dulu masuk lewat jalur khusus yang kita sebut <em>Air Intake System</em>.
     </p>
 
     <p>
-    Banyak pemilik kendaraan hanya memperhatikan oli mesin atau bahan bakar, padahal kualitas udara yang masuk juga sangat menentukan performa mesin. Udara yang bersih dan mengalir dengan lancar membantu proses pembakaran menjadi lebih sempurna, sedangkan udara yang kotor atau alirannya terhambat dapat menyebabkan tenaga berkurang, konsumsi bahan bakar meningkat, hingga emisi gas buang menjadi lebih tinggi.
+    Realitanya, banyak orang seringnya cuma ingat ganti oli mesin atau isi bensin, tapi malah lupa soal kualitas udara yang masuk. Padahal, udara yang bersih dan nggak terhambat bikin pembakaran jadi lebih baik. Kalau udara terhalang atau banyak kotoran, mesin bisa ngempos, bensin makin boros, bahkan emisi gas buangnya naik.
     </p>
     
     <p>
-    Melalui artikel ini kita akan mempelajari bagaimana udara bergerak dari luar kendaraan hingga masuk ke ruang bakar, mengenal fungsi setiap komponen yang dilaluinya, serta memahami mengapa perawatan sistem air intake sangat penting bagi kesehatan mesin.
-    </p>
+    Lewat artikel ini, kita bakal cari tahu perjalanan udara mulai dari luar mobil sampai ke ruang bakar, kenalan satu per satu sama komponen yang dia lewatin, dan paham kenapa merawat sistem air intake itu penting banget buat kesehatan mesin.
+	</p>
 
     <h2 id="apa-itu">Apa Itu Sistem Air Intake?</h2>
     
     <p>
-    Air Intake System adalah rangkaian komponen yang bertugas mengalirkan udara dari lingkungan luar menuju ruang bakar mesin. Sistem ini tidak hanya berfungsi sebagai jalur udara, tetapi juga memastikan udara yang masuk memiliki jumlah, tekanan, suhu, dan tingkat kebersihan yang sesuai dengan kebutuhan mesin.
+    Sistem air intake adalah kumpulan komponen yang mengalirkan udara dari luar ke ruang bakar mesin. Tugasnya bukan sekadar menyalurkan udara, tapi memastikan udara yang masuk kadar, tekanan, suhu, dan kebersihannya sesuai kebutuhan mesin.
     </p>
     
     <p>
-    Pada kendaraan modern, sistem air intake juga bekerja sama dengan berbagai sensor elektronik. Informasi dari sensor tersebut digunakan oleh ECU (Engine Control Unit) untuk menghitung jumlah bahan bakar yang harus disemprotkan oleh injektor sehingga rasio udara dan bahan bakar tetap ideal.
-    </p>
+    Di mobil-mobil modern, sistem intake ini juga terhubung ke beragam sensor elektronik. Sensor-sensor ini mengirimkan data ke ECU (Engine Control Unit), supaya ECU bisa mengatur berapa banyak bahan bakar yang harus disemprotkan injektor. Tujuannya, campuran udara dan bensin tetap ideal.
+	</p>
     
     <p>
-    Karena itulah kerusakan pada salah satu komponen air intake sering kali menyebabkan berbagai gejala seperti tarikan mesin terasa berat, idle tidak stabil, konsumsi bahan bakar meningkat, atau bahkan lampu Check Engine menyala.
-    </p>
+    Makanya, kalau ada satu komponen air intake yang bermasalah, efeknya bisa langsung terasa. Tarikan mesin jadi berat, idle nggak stabil, konsumsi bahan bakar boros, sampai lampu Check Engine tiba-tiba menyala.
+	</p>
 
-    <h2 id="penting">Mengapa Sistem Air Intake Sangat Penting?</h2>
+    <h2 id="penting">Kenapa Sistem Air Intake Penting?</h2>
     
     <p>
-    Fungsi utama sistem air intake adalah memastikan mesin selalu memperoleh udara yang cukup dan bersih. Jumlah udara yang masuk akan menentukan seberapa banyak bahan bakar yang dapat dibakar secara efisien. Semakin akurat pengukuran udara, semakin baik pula proses pembakaran yang terjadi di dalam silinder.
+    Tugas utama air intake simpel: memastikan mesin dapat udara yang cukup dan bersih. Jumlah udara yang masuk itulah yang bakal menentukan seberapa banyak bensin bisa terbakar sempurna. Kalau data udara akurat, pembakaran di silinder pun makin bagus.
     </p>
     
     <p>
-    Sistem ini juga berperan menjaga efisiensi bahan bakar, meningkatkan tenaga mesin, mengurangi emisi gas buang, serta membantu ECU mengambil keputusan berdasarkan data yang diterima dari sensor MAF, MAP, maupun IAT.
+    Sistem ini juga bantu mesin lebih irit bahan bakar, menambah tenaga, meredam emisi gas buang, dan menjadi acuan buat ECU lewat data dari sensor-sensor seperti MAF, MAP, atau IAT.
     </p>
     
     <p>
-    Oleh karena itu, komponen seperti filter udara, throttle body, dan sensor-sensor pada jalur intake tidak boleh dianggap sepele. Gangguan kecil pada salah satu komponen dapat memengaruhi keseluruhan performa kendaraan.
+    Jadi jangan remehkan filter udara, throttle body, atau sensor-sensor di jalur intake. Ada gangguan kecil saja di salah satu bagian, performa mobil bisa langsung menurun drastis.
     </p>
 
     <h2 id="perjalanan">Perjalanan Setetes Udara</h2>
     <p>
-    <em>Bayangkan Anda adalah satu partikel udara yang baru saja terhirup dari lingkungan sekitar kendaraan. Perjalanan Anda tampak sederhana, tetapi sebelum akhirnya ikut menghasilkan tenaga mesin, Anda harus melewati serangkaian komponen yang masing-masing memiliki tugas penting.</em>
+    <em> Bayangkan Anda jadi satu partikel udara yang baru terhirup dari sekitar mobil. Kedengarannya sepele, tapi sebelum Anda benar-benar ikut “meledak” di ruang bakar, harus melewati serangkaian komponen yang tugasnya krusial.</em>
     </p>
     
     <p>
-    Perjalanan dimulai dari bagian depan kendaraan. Saat mesin bekerja, tekanan yang tercipta di dalam saluran intake akan menarik udara dari luar. Namun udara tersebut tidak langsung masuk ke ruang bakar. Masih ada beberapa "gerbang pemeriksaan" yang harus dilewati agar mesin hanya menerima udara yang bersih dan dalam jumlah yang tepat.
+    Perjalanan dimulai dari bagian depan mobil. Begitu mesin hidup, tekanan di saluran intake “memanggil” udara dari luar. Tapi udara itu nggak langsung masuk ke mesin karena masih harus melewati beberapa filter dan sensor. Semua proses ini dilewati supaya mesin hanya menerima udara bersih, segar, dan tepat jumlahnya.
     </p>
     
     <p>
-    Setiap komponen yang Anda lewati memiliki fungsi berbeda. Ada yang bertugas menyaring debu, ada yang mengukur jumlah udara, ada yang mendeteksi suhu udara, hingga ada yang mengatur seberapa besar udara boleh masuk ke mesin. Semua proses ini berlangsung hanya dalam hitungan milidetik dan terus berulang ribuan kali setiap menit ketika mesin hidup.
+    Setiap bagian punya tugas sendiri. Ada yang menyaring debu, menghitung volume udara, mendeteksi suhu, sampai mengatur seberapa banyak udara yang boleh masuk. Semua proses berlangsung dalam hitungan milidetik—dan diulang ribuan kali tiap menit selama mesin beroperasi.
     </p>
     
     <p>
-    Mari kita ikuti perjalanan tersebut dari awal hingga akhir.
-    </p>
+    Yuk, kita lihat satu per satu jalurnya.
 
     <h2 id="filter">1. Filter Udara – Gerbang Pertama</h2>
 
@@ -160,18 +159,16 @@ export const airIntakeSystemArticle: Article = {
 
     
     <p>
-    Komponen pertama yang ditemui udara adalah <em>filter udara</em>. Tugasnya sederhana tetapi sangat penting, yaitu menyaring debu, pasir, serbuk halus, daun kecil, maupun partikel lain yang terbawa dari udara luar.
+    Begitu masuk, udara langsung bertemu si <em>Filter Udara</em>. Fungsinya? Sederhana tapi penting—menyaring debu, pasir, serbuk, daun kecil, atau partikel asing lain dari udara luar.    
+    <p>
+    Kalau partikel itu lolos, mereka bisa bikin dinding silinder, piston, katup, dan bagian dalam mesin cepat aus. Makanya, filter udara jadi garis pertahanan pertama buat mesin.
     </p>
     
     <p>
-    Apabila partikel tersebut masuk ke dalam mesin tanpa penyaringan maka dinding silinder, piston, katup, dan komponen internal lainnya dapat mengalami keausan lebih cepat. Oleh karena itu filter udara merupakan garis pertahanan pertama bagi mesin.
-    </p>
-    
-    <p>
-    Filter udara yang bersih memungkinkan udara mengalir dengan lancar. Sebaliknya, filter yang terlalu kotor akan meningkatkan hambatan aliran udara sehingga tenaga mesin dapat menurun dan konsumsi bahan bakar meningkat.
+    Selama filter bersih, udara pun bebas mengalir. Tapi kalau filter terlalu kotor, aliran udara bakal terhambat, mesin jadi loyo, dan bensin pun boros.
     </p>
 
-    <h2 id="maf">2. Sensor MAF – Menghitung Udara</h2>
+    <h2 id="maf">2. Sensor MAF – Penghitung Udara</h2>
 
     <figure>
     <img src="/images/articles/roadmaps/001 air intake/R002-sensor-maf.webp" alt="Roadmap pembelajaran air intake">
@@ -179,18 +176,18 @@ export const airIntakeSystemArticle: Article = {
     </figure>
     
     <p>
-    Setelah melewati filter udara, pada banyak kendaraan modern udara akan melewati <em>Mass Air Flow (MAF) Sensor</em>. Sensor ini bertugas mengukur jumlah udara yang benar-benar masuk ke mesin.
+    Selepas filter udara, di banyak mobil modern, udara akan melewati sensor Mass Air Flow (MAF). Tugasnya menghitung seberapa banyak udara benar-benar masuk ke mesin.
     </p>
     
     <p>
-    Data dari sensor MAF dikirimkan ke ECU. Berdasarkan informasi tersebut ECU menghitung berapa banyak bahan bakar yang harus disemprotkan oleh injektor agar pembakaran tetap ideal.
-    </p>
+    Data dari sensor MAF ini dikirim ke ECU. Dari situ, ECU bisa mengatur banyaknya bensin yang harus diinjeksikan, supaya pembakarannya ideal.
+	</p>
     
     <p>
-    Apabila sensor MAF kotor atau rusak, data yang diterima ECU menjadi tidak akurat. Akibatnya campuran udara dan bahan bakar bisa terlalu kaya maupun terlalu miskin sehingga performa mesin menurun.
+    Kalau sensor MAF kotor atau rusak, data yang masuk ke ECU jadi ngaco. Efeknya, campuran udara dan bensin malah terlalu kaya atau miskin, dan mesin kehilangan performa.
     </p>
     
-    <h2>3. Sensor IAT – Mengukur Suhu Udara</h2>
+    <h2>3. Sensor IAT – Pengukur Suhu Udara</h2>
 
     <figure>
     <img src="/images/articles/roadmaps/001 air intake/R003-sensor-iat.webp" alt="Roadmap pembelajaran air intake">
@@ -198,15 +195,15 @@ export const airIntakeSystemArticle: Article = {
     </figure>
     
     <p>
-    Selain jumlah udara, suhu udara juga memengaruhi proses pembakaran. Karena itu banyak kendaraan dilengkapi dengan <em>Intake Air Temperature (IAT) Sensor</em>.
+    Selain volume, suhu udara juga penting buat pembakaran. Di sini, sensor <em>Intake Air Temperature (IAT)</em> berperan.
     </p>
     
     <p>
-    Udara yang lebih dingin memiliki kerapatan lebih tinggi dibandingkan udara panas. Informasi suhu dari sensor IAT membantu ECU menyesuaikan strategi penyemprotan bahan bakar dan pengapian agar mesin bekerja lebih efisien.
+    Udara dingin itu lebih rapat daripada udara panas. Dengan suhu yang tercatat di sensor IAT, ECU bisa menyesuaikan semprotan bahan bakar dan waktu pengapian. Hasilnya, mesin terus irit dan efisien, mau cuaca panas atau dingin.
     </p>
     
     <p>
-    Walaupun ukurannya kecil, sensor ini memiliki peran penting terutama ketika kendaraan digunakan pada kondisi cuaca yang berbeda-beda.
+    Walau ukurannya kecil, peran sensor ini vital—terutama ketika cuaca berubah atau mobil digunakan di daerah yang ekstrim.
     </p>
 
     <h2 id="throttle">4. Throttle Body – Gerbang Pengatur Udara</h2>
@@ -217,22 +214,22 @@ export const airIntakeSystemArticle: Article = {
     </figure>
     
     <p>
-    Setelah melewati sensor-sensor, udara menuju throttle body. Komponen ini berfungsi sebagai pintu yang mengatur seberapa banyak udara boleh masuk ke mesin.
+    Setelah semua sensor, udara masuk lewat <em>throttle body</em>. Inilah “pintu” utama—mengatur seberapa banyak udara boleh masuk ke mesin.
     </p>
     
     <p>
-    Ketika pedal gas diinjak, throttle body akan membuka lebih lebar sehingga aliran udara bertambah. Sebaliknya saat kendaraan idle, bukaan throttle hanya sedikit agar putaran mesin tetap stabil.
+    Pijak pedal gas, throttle body terbuka lebar; lepas gas atau idle, throttle menutup nyaris rapat, supaya putaran mesin stabil.
     </p>
     
     <p>
-    Throttle body modern bekerja sangat presisi dan dikendalikan oleh ECU pada banyak kendaraan. Karena itu kebersihan throttle body sangat memengaruhi kenyamanan berkendara, terutama saat langsam.
-    </p>
+    Di mobil-mobil keluaran sekarang, throttle body dikendalikan langsung ECU. Kalau throttle body kotor, sensasinya pun kerasa: mesin suka tersendat saat langsam atau respons gas jadi telat.
+	</p>
     
     <p>
-    Pembahasan lebih lengkap mengenai throttle body akan dijelaskan pada artikel khusus AutoLogika.
+    Detail soal throttle body nanti akan dibahas di artikel khusus AutoLogika.ID.
     </p>
     
-    <h2 id="manifold">5. Intake Manifold – Membagi Udara</h2>
+    <h2 id="manifold">5. Intake Manifold – Pembagi Udara</h2>
     
     <figure>
     <img src="/images/articles/roadmaps/001 air intake/R005-intake-manifold.webp" alt="Roadmap pembelajaran air intake">
@@ -240,35 +237,35 @@ export const airIntakeSystemArticle: Article = {
     </figure>
 
     <p>
-    Sesudah melewati throttle body, udara memasuki intake manifold. Komponen ini bertugas membagi udara secara merata menuju setiap silinder mesin.
+    Setelah throttle body, giliran intake manifold yang bekerja. Tugasnya membagi udara secara merata ke tiap silinder mesin.
     </p>
     
     <p>
-    Distribusi udara yang seimbang membantu setiap silinder menghasilkan tenaga yang relatif sama sehingga mesin bekerja lebih halus dan efisien.
+    Distribusi yang rata bikin tiap silinder menghasilkan tenaga sama kuat, mesin pun jadi lebih halus dan efisien.
     </p>
     
     <p>
-    Bentuk intake manifold dirancang sedemikian rupa agar aliran udara tetap stabil pada berbagai putaran mesin.
+    Bentuk intake manifold juga didesain khusus, biar aliran udara tetap lancar di semua putaran mesin.
     </p>
 
     <h2 id="ecu">Bagaimana ECU Memanfaatkan Semua Data Ini?</h2>
     
     <p>
-    Selama udara melewati sistem intake, ECU menerima berbagai informasi dari sensor-sensor yang terpasang. Data tersebut digunakan untuk menentukan jumlah bahan bakar yang harus disemprotkan, waktu pengapian, serta berbagai strategi pengendalian mesin lainnya.
+    Sepanjang udara berjalan di sistem intake, ECU sibuk mengumpulkan dan mengolah data dari beragam sensor. Data inilah yang dipakai buat menentukan seberapa banyak bahan bakar harus disemprotkan, kapan pengapian terjadi, dan strategi kerja mesin lainnya.
     </p>
     
     <p>
-    Semakin akurat data yang diterima ECU, semakin optimal pula proses pembakaran yang terjadi. Sebaliknya, apabila salah satu sensor memberikan informasi yang keliru, performa mesin dapat menurun meskipun komponen mekanis lainnya masih dalam kondisi baik.
+    Semakin akurat data ke ECU, makin optimal juga proses pembakarannya. Sebaliknya, kalau ada data sensor yang meleset, performa mesin langsung drop—meskipun komponen mekanis lainnya masih oke.
     </p>
     
     <p>
-    Inilah alasan mengapa sensor pada sistem air intake memiliki peranan yang sama pentingnya dengan komponen mekanis.
+    Karena itu, sensor-sensor di sistem air intake punya peran sepenting komponen mekanis.
     </p>
 
     <h2 id="gangguan">Gangguan yang Sering Terjadi</h2>
     
     <p>
-    Walaupun terlihat sederhana, sistem air intake dapat mengalami berbagai gangguan akibat usia pemakaian maupun kurangnya perawatan.
+    Meski kelihatannya simpel, sistem air intake suka bikin masalah kalau sudah tua atau jarang dirawat.
     </p>
     
     <ul>
@@ -281,24 +278,25 @@ export const airIntakeSystemArticle: Article = {
     </ul>
     
     <p>
-    Gangguan-gangguan tersebut sering menimbulkan gejala seperti tarikan mesin terasa berat, konsumsi bahan bakar meningkat, idle tidak stabil, hingga lampu Check Engine menyala.
-    </p>
+    Efeknya? Tarikan mesin berat, konsumsi bensin boros, idle nggak stabil, sampai lampu Check Engine nyala tiba-tiba.
+</p>
 
     <h2 id="kesimpulan">Kesimpulan</h2>
     
     <p>
-    Air Intake System merupakan salah satu sistem paling penting pada kendaraan modern. Sistem ini tidak hanya mengalirkan udara menuju mesin, tetapi juga memastikan udara yang masuk memiliki jumlah, suhu, dan kualitas yang sesuai dengan kebutuhan proses pembakaran.
+    Sistem air intake termasuk jantung utama di kendaraan modern. Tugasnya lebih dari sekadar mengalirkan udara—sistem ini memastikan udara yang masuk jumlahnya pas, suhunya oke, dan bersih.
     </p>
     
     <p>
-    Setiap komponen di dalamnya memiliki fungsi yang saling berkaitan. Kerusakan kecil pada salah satu bagian dapat memengaruhi performa mesin secara keseluruhan.
+    Masing-masing komponen saling berkaitan, jadi kerusakan kecil pun bisa merusak performa mesin secara keseluruhan.
     </p>
     
     <p>
-    Pada artikel-artikel berikutnya, AutoLogika akan membahas setiap komponen tersebut secara lebih mendalam sehingga Anda dapat memahami cara kerja, gejala kerusakan, serta metode perawatannya dengan lebih mudah.
+    Di artikel-artikel berikutnya, AutoLogika bakal mengupas satu per satu komponen ini. Anda jadi lebih paham cara kerja, gejala kerusakan, dan tips merawatnya dengan gampang.
     </p>
    
     `,
+
     
 // =====================================================
 // KNOWLEDGE BOX

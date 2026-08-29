@@ -100,40 +100,40 @@ export const throttleBodyArticle: Article = {
     body: `
     <h2 id="ringkasan">Ringkasan</h2>
     <p>
-    Throttle body adalah komponen pada sistem Air Intake yang berfungsi mengatur jumlah udara yang masuk ke mesin. Pada mobil modern, bukaan throttle tidak lagi dihubungkan langsung dengan pedal gas menggunakan kabel, melainkan dikendalikan secara elektronik oleh Engine Control Unit (ECU) berdasarkan berbagai data dari sensor kendaraan.
+    Throttle body itu semacam “pintu gerbang” di sistem Air Intake mobil, tugasnya mengatur seberapa banyak udara masuk ke mesin. Di mobil-mobil modern, throttle body ini nggak lagi digerakkan kabel yang langsung terhubung ke pedal gas. Sekarang, semua sudah serba elektronik. Engine Control Unit (ECU) yang mengatur buka-tutup throttle body, menyesuaikan dengan data-data sensor dari mesin.
     </p>
 
     <p>
-    Karena berperan sebagai "gerbang udara", kondisi throttle body sangat memengaruhi performa mesin. Throttle body yang kotor dapat mengganggu aliran udara sehingga menyebabkan idle tidak stabil, respons akselerasi menurun, konsumsi bahan bakar meningkat, hingga lampu Check Engine menyala pada kondisi tertentu.
+Karena perannya sangat penting, kondisi throttle body sangat berpengaruh ke performa mesin. Kalau throttle body kotor, aliran udara bisa terganggu. Akibatnya, idle jadi nggak stabil, akselerasi terasa berat, konsumsi bahan bakar boros, bahkan kadang lampu Check Engine tiba-tiba nyala.
     </p>
 
     <p>
-    Melalui artikel ini, Anda akan mempelajari fungsi throttle body, komponen penyusunnya, cara kerjanya, penyebab throttle body menjadi kotor, gejala kerusakan, hingga langkah perawatan yang benar agar performa mesin tetap optimal.
+Lewat artikel ini, kamu bakal belajar fungsi throttle body, komponennya, cara kerja, penyebab kotor, gejala kerusakan, dan langkah tepat merawatnya supaya performa mesin tetap prima.
     </p>
 
-    <h2 id="fakta-singkat-autologika">🔍 Fakta Singkat AutoLogika.id</h2>
+    <h2 id="fakta-singkat-autologika">🔍 Fakta Singkat ala AutoLogika.id</h2>
     <ul>
-    <li>Throttle body mengatur jumlah udara yang masuk ke mesin.</li>
-    <li>Sebagian besar mobil modern menggunakan Electronic Throttle Body (ETB) yang dikendalikan ECU.</li>
-    <li>Throttle body yang kotor dapat menyebabkan idle tidak stabil dan respons pedal gas menjadi kurang baik.</li>
-    <li>Membersihkan throttle body secara berkala dapat membantu menjaga performa mesin, tetapi prosedurnya harus dilakukan dengan benar agar tidak merusak komponen elektronik.</li>
+    <li>Throttle body itu yang mengatur jumlah udara ke mesin.</li>
+    <li>Di mobil modern, throttle body sudah pakai sistem elektronik (ETB) yang dikendalikan ECU.</li>
+    <li>Kalau throttle body kotor, idle jadi nggak stabil, pedal gas terasa berat.</li>
+    <li>Bersihin throttle body itu penting — tapi perlu hati-hati, jangan asal biar nggak merusak bagian elektroniknya.</li>
     </ul>
 
     <h2 id="pendahuluan">Pendahuluan</h2>
     <p>
-    Pernahkah Anda menginjak pedal gas tetapi mobil terasa kurang responsif, atau putaran mesin naik turun saat berhenti di lampu merah? Banyak orang langsung menyalahkan busi, injektor, atau bahkan mesin. Padahal, salah satu penyebab yang cukup sering ditemukan justru berasal dari throttle body yang kotor atau tidak bekerja sebagaimana mestinya.
+    Pernah nggak sih, kamu injek gas tapi mobil kayak males lari? Atau pas berhenti di lampu merah, rpm naik turun sendiri? Banyak orang mikirnya pasti busi atau injektor bermasalah, padahal sering kali biang keroknya ada di throttle body yang sudah kotor atau macet.
     </p>
 
     <p>
-    Throttle body merupakan salah satu komponen utama pada sistem Air Intake yang bertugas mengatur jumlah udara sebelum masuk ke intake manifold. Pada mobil modern, komponen ini bekerja bersama ECU dan berbagai sensor untuk memastikan mesin selalu menerima udara sesuai dengan kebutuhan pada setiap kondisi berkendara.
+Throttle body ini bagian utama di sistem Air Intake, fungsinya ngatur udara ke intake manifold. Di mobil-mobil kekinian, throttle body kerja bareng ECU dan sensor-sensor lain buat memastikan udara ke mesin selalu pas, kapan pun itu.
     </p>
 
     <p>
-    Meskipun bentuknya relatif sederhana, throttle body memiliki peran besar dalam menjaga performa mesin, efisiensi bahan bakar, dan kenyamanan berkendara. Karena itu, memahami cara kerja serta perawatannya merupakan langkah penting bagi setiap pemilik kendaraan.
+Walaupun bentuknya sederhana, throttle body punya peran besar buat jaga tenaga mesin, keiritan bahan bakar, dan kenyamanan kamu waktu nyetir. Jadi, ngerti cara kerja dan perawatannya wajib buat pemilik kendaraan apa pun.
     </p>
 
     <p>
-    Jika pada artikel sebelumnya kita telah mempelajari Sistem Air Intake secara keseluruhan, kali ini kita akan membahas throttle body secara lebih mendalam, mulai dari fungsi, komponen, cara kerja, hingga berbagai gejala yang muncul ketika throttle body mengalami gangguan.
+Kalau di artikel sebelumnya kita cuma bahas sistem Air Intake secara umum, kali ini fokus kita benar-benar di throttle body: mulai dari fungsinya, isinya apa aja, cara kerjanya, sampai tanda-tanda kalau throttle body lagi bermasalah. Yuk, lanjut!
     </p>
 
     <h2 id="apa-itu-throttle-body">Apa Itu Throttle Body?</h2>
@@ -144,31 +144,31 @@ export const throttleBodyArticle: Article = {
     </figure>
 
     <p>
-    Throttle body adalah komponen pada sistem <em>Air Intake</em> yang berfungsi mengatur jumlah udara yang masuk ke mesin. Komponen ini bekerja seperti sebuah pintu yang dapat membuka dan menutup sesuai kebutuhan mesin. Semakin besar bukaan throttle body, semakin banyak udara yang dapat mengalir menuju intake manifold dan ruang bakar.
+    Throttle body itu perangkat di sistem Air Intake yang fungsinya, ya, ngatur jumlah udara yang masuk ke mesin. Bisa dibilang kayak pintu yang buka tutup tergantung kebutuhan mesin. Semakin lebar bukaannya, makin banyak udara yang ngalir ke intake manifold, otomatis ke ruang bakar juga.
     </p>
     
     <p>
-    Pada kendaraan modern, throttle body tidak lagi sekadar menjadi katup mekanis yang terhubung langsung dengan pedal gas. Sebagian besar mobil saat ini telah menggunakan <em>Electronic Throttle Body (ETB)</em>, yaitu sistem yang dikendalikan oleh <strong>Engine Control Unit (ECU)</strong>. Ketika pengemudi menekan pedal gas, ECU akan menghitung kebutuhan udara berdasarkan berbagai data sensor sebelum menggerakkan throttle body ke posisi yang paling sesuai.
+    Mobil-mobil modern udah nggak pakai mekanis kabel kayak dulu lagi, sekarang throttle body rata-rata jenis Electronic Throttle Body (ETB). ECU yang kontrol semuanya. Kamu injek gas, ECU cek data dari sensor, lalu throttle body dibuka segede yang dibutuhkan mesin.
     </p>
     
     <p>
-    Dengan cara tersebut, mesin dapat memperoleh jumlah udara yang lebih akurat pada setiap kondisi berkendara, baik saat langsam, berakselerasi, maupun ketika melaju pada kecepatan tinggi. Hasilnya adalah performa mesin yang lebih halus, konsumsi bahan bakar yang lebih efisien, serta emisi gas buang yang lebih rendah.
+    Sistem ini bikin mesin dapet suplai udara tepat sesuai yang dibutuhin: entah lagi idle, akselerasi, sampai jalan kencang di tol. Hasilnya, tenaga terasa halus, bensin irit, dan emisi gas buangnya pun turun.
     </p>
 
-    <h2 id="mengapa-dibutuhkan">Mengapa Throttle Body Dibutuhkan?</h2>
+    <h2 id="mengapa-dibutuhkan">Kenapa Throttle Body Itu Penting?</h2>
     <p>
-    Mesin tidak selalu membutuhkan jumlah udara yang sama. Saat mesin hidup dalam kondisi idle, kebutuhan udara relatif sedikit. Sebaliknya, ketika pedal gas diinjak untuk berakselerasi atau menyalip kendaraan lain, mesin memerlukan udara dalam jumlah yang jauh lebih besar agar proses pembakaran dapat menghasilkan tenaga yang dibutuhkan.
+    Udara yang dibutuhkan mesin selalu berubah-ubah. Pas mesin idle, cuma butuh sedikit udara. Tapi waktu kamu injek gas kenceng, mesin butuh udara jauh lebih banyak biar pembakaran sempurna dan tenaga ngacir.
     </p>
     
     <p>
-    Apabila udara dibiarkan mengalir bebas tanpa pengaturan, mesin akan kesulitan menjaga putaran idle, campuran udara dan bahan bakar menjadi tidak ideal, serta konsumsi bahan bakar dapat meningkat. Oleh karena itu, throttle body berfungsi mengatur aliran udara secara presisi sesuai kebutuhan mesin pada setiap kondisi.
+    Kalau udara ke mesin nggak diatur, putaran idle gampang limbung, campuran udara-bensin bisa nggak pas, dan ujungnya konsumsi bahan bakar boros banget. Nah, makanya throttle body bertugas buat ngatur aliran udara agar selalu presisi sesuai keperluan mesin.
     </p>
     
     <p>
-    Pada kendaraan modern, pengaturan tersebut dilakukan secara otomatis oleh ECU sehingga pembukaan throttle tidak selalu sama dengan seberapa dalam pedal gas diinjak. ECU juga mempertimbangkan berbagai informasi dari sensor agar mesin tetap bekerja dengan halus dan efisien.
+    Mobil modern bikin semuanya otomatis lewat ECU. Jadi, bukaannya throttle nggak selalu 100% ngikutin seberapa dalam kamu injek gas. ECU juga selalu pakai data dari sensor-sensor biar mesin tetap halus dan irit.
     </p>
 
-    <h2 id="letak">Di Mana Letak Throttle Body?</h2>
+    <h2 id="letak">Letak Throttle Body di Mobil</h2>
     
     <figure class="article-diagram">
 
@@ -183,50 +183,50 @@ export const throttleBodyArticle: Article = {
     </figure>
 
     <p>
-    Throttle body umumnya terletak di antara saluran udara setelah filter udara dan sebelum intake manifold. Pada kendaraan yang menggunakan sensor MAF, throttle body biasanya berada setelah sensor tersebut sehingga udara yang telah diukur dapat langsung diatur sebelum masuk ke mesin.
+    Throttle body biasanya ada di antara saluran udara sesudah filter udara dan sebelum intake manifold. Kalau mobil kamu pakai sensor MAF, throttle body posisinya tepat setelah sensor itu, supaya udara yang diukur langsung bisa diatur sebelum ke mesin.
     </p>
     
     <p>
-    Posisi throttle body dapat sedikit berbeda pada setiap jenis kendaraan, tetapi prinsip kerjanya tetap sama, yaitu mengendalikan jumlah udara yang masuk ke intake manifold.
+    Letaknya beda-beda tergantung mobil, tapi prinsip kerjanya tetap: throttle body ngatur jumlah udara ke intake manifold.
     </p>
 
     <h2 id="fungsi">Fungsi Throttle Body</h2>
     <p>
-    Throttle body memiliki beberapa fungsi penting yang saling berkaitan dalam menjaga performa mesin. Berikut fungsi utamanya:
+    Beberapa fungsi utama throttle body:
     </p>
     
     <ul>
     
     <li>
-    <strong>Mengatur jumlah udara yang masuk ke mesin.</strong> Bukaan throttle menentukan banyaknya udara yang mengalir menuju ruang bakar.
+    <strong>Ngatur jumlah udara yang masuk mesin.</strong> Bukaannya menentukan volume udara ke ruang bakar.
     </li>
     
     <li>
-    <strong>Menjaga putaran idle tetap stabil.</strong> Saat pedal gas tidak diinjak, throttle body hanya membuka sedikit agar mesin tetap hidup dengan putaran yang stabil.
+    <strong>Jaga idle tetap stabil.</strong> Throttle body cuma buka sedikit waktu pedal nggak diinjek supaya mesin tetap nyala mulus.
     </li>
     
     <li>
-    <strong>Membantu ECU mengatur campuran udara dan bahan bakar.</strong> Data mengenai bukaan throttle digunakan bersama informasi dari sensor lain untuk menentukan jumlah bahan bakar yang harus disemprotkan.
+    <strong>Bantu ECU ngatur rasio udara dan bahan bakar.</strong> Data bukaan throttle digabung sama data sensor-sensor lain.
     </li>
     
     <li>
-    <strong>Meningkatkan respons akselerasi.</strong> Ketika pengemudi menekan pedal gas, throttle body membuka lebih lebar sehingga mesin memperoleh udara tambahan untuk menghasilkan tenaga yang lebih besar.
+    <strong>Bikin respon akselerasi lebih baik.</strong> Pas kamu injek gas, throttle body tambah besar bukaannya, tenaga jadi lebih keluar.
     </li>
     
     <li>
-    <strong>Mendukung efisiensi bahan bakar dan mengurangi emisi.</strong> Pengaturan udara yang akurat membantu proses pembakaran berlangsung lebih sempurna.
-    </li>
+    <strong>Dukung keiritan bahan bakar dan kurangi emisi.</strong> Pengaturan udara yang pas, pembakaran pun lebih sempurna.
+	</li>
     
     </ul>
 
     <h2 id="cara-kerja">Cara Kerja Throttle Body</h2>
     
     <p>
-    Throttle body bekerja dengan mengatur besar kecilnya bukaan katup (throttle plate) sehingga jumlah udara yang masuk ke mesin selalu sesuai dengan kebutuhan. Saat mesin membutuhkan lebih banyak tenaga, throttle body akan membuka lebih lebar agar aliran udara meningkat. Sebaliknya, ketika mesin berada pada kondisi idle, throttle body hanya membuka sedikit untuk menjaga putaran mesin tetap stabil.
+    Throttle body itu kerja dengan cara buka-tutup plat throttle (throttle plate) untuk atur berapa banyak udara yang masuk ke mesin. Butuh tenaga lebih? Throttle dibuka lebih lebar. Lagi idle? Throttle cuma buka sedikit, cukup buat mesin nggak mati.
     </p>
     
     <p>
-    Pada mobil modern, seluruh proses ini dikendalikan oleh ECU berdasarkan informasi dari berbagai sensor. ECU kemudian menggerakkan motor elektrik pada throttle body untuk membuka atau menutup katup sesuai kebutuhan mesin.
+    Di mobil modern, semua dikendalikan ECU. ECU ambil data dari sensor-sensor, lalu kasih perintah ke motor elektrik di throttle body buat ngatur buka-tutup throttle plate.
     </p>
 
     <h2 id="cara-kerja">Diagram Cara Kerja Throttle Body</h2>
@@ -247,19 +247,19 @@ export const throttleBodyArticle: Article = {
     
     <ol>
     
-    <li>Pengemudi menekan pedal gas.</li>
+    <li>Kamu injek pedal gas,</li>
     
-    <li>Sensor pedal gas mengirimkan sinyal ke ECU.</li>
+    <li>Sensor pedal gas kirim sinyal ke ECU,</li>
     
-    <li>ECU menghitung kebutuhan udara berdasarkan berbagai data sensor.</li>
+    <li>ECU hitung kebutuhan udara,</li>
     
-    <li>Motor pada throttle body membuka throttle plate sesuai perintah ECU.</li>
+    <li>Motor throttle body buka throttle plate,</li>
     
-    <li>Udara mengalir menuju intake manifold.</li>
+    <li>Udara masuk ke intake manifold,</li>
     
-    <li>Sensor MAF dan sensor IAT membantu ECU memastikan jumlah serta kondisi udara yang masuk.</li>
+    <li>Sensor MAF/IAT bantu ECU pastiin jumlah dan suhu udara,</li>
     
-    <li>ECU menyesuaikan jumlah bahan bakar sehingga proses pembakaran tetap ideal.</li>
+    <li>ECU sesuaikan semprotan bensin biar pembakaran ideal.</li>
     
     </ol>
 
@@ -272,7 +272,7 @@ export const throttleBodyArticle: Article = {
     </h3>
     
     <p>
-    Throttle body tidak bekerja sendirian. ECU memanfaatkan informasi dari berbagai sensor untuk menentukan posisi throttle yang paling tepat, diantaranya :
+    Throttle body nggak kerja sendiri. ECU butuh data dari beberapa sensor: :
     </p>
     
     <ul>
@@ -281,37 +281,23 @@ export const throttleBodyArticle: Article = {
     
     <li>Sensor IAT mengukur suhu udara masuk.</li>
     
-    <li>Sensor MAP digunakan pada kendaraan tertentu untuk mengukur tekanan udara di intake manifold.</li>
+    <li>Sensor MAP (di mobil tertentu) mengukur tekanan udara di intake manifold.</li>
     
-    <li>Sensor posisi pedal gas mendeteksi keinginan pengemudi saat menginjak pedal akselerator.</li>
+    <li>Sensor posisi pedal gas mendeteksi berapa dalam pedal diinjak.</li>
     
     </ul>
 
     <h2 id="etb-vs-kabel">Electronic Throttle Body vs Throttle Body Kabel</h2>
     <p>
-    Seiring perkembangan teknologi otomotif, sistem throttle body mengalami perubahan yang cukup besar. Jika pada kendaraan lama bukaan throttle dikendalikan langsung oleh kabel yang terhubung ke pedal gas, maka pada sebagian besar mobil modern proses tersebut telah digantikan oleh <strong>Electronic Throttle Body (ETB)</strong> yang dikendalikan secara elektronik oleh ECU.
+    Dulu, throttle body pakai mekanisme kabel, jadi pedal gas langsung narik throttle plate lewat kabel baja. Sistem ini simpel dan gampang diservis, tapi bukaannya throttle benar-benar ngikutin pedal gas, ECU nggak punya banyak “kendali”.
     </p>
     
     <p>
-    Perubahan ini memungkinkan mesin mengatur aliran udara dengan lebih presisi sehingga performa, efisiensi bahan bakar, dan emisi gas buang dapat dioptimalkan sesuai kondisi berkendara.
+Sekarang, mayoritas mobil sudah pakai Electronic Throttle Body (ETB). Di sini pedal gas enggak lagi terhubung langsung ke throttle body. Ada sensor di pedal, sinyalnya dikirim ke ECU, lalu ECU hitung kebutuhan udara dan perintahkan motor throttle body buat buka-tutup sesuai kondisi mesin.
     </p>
-    
-    <h3 id="throttle-kabel">Throttle Body Kabel</h3>
+        
     <p>
-    Pada sistem throttle body kabel, pedal gas terhubung langsung ke throttle plate menggunakan kabel baja. Ketika pengemudi menginjak pedal gas, kabel akan menarik throttle plate sehingga udara yang masuk ke mesin bertambah.
-    </p>
-    
-    <p>
-    Sistem ini memiliki konstruksi yang sederhana dan mudah diperbaiki, tetapi ECU memiliki kemampuan yang terbatas dalam mengatur bukaan throttle karena sebagian besar ditentukan langsung oleh posisi pedal gas.
-    </p>
-    
-    <h3 id="electronic-throttle-body">Electronic Throttle Body (ETB)</h3>
-    <p>
-    Pada sistem ETB, pedal gas tidak lagi terhubung langsung ke throttle body. Posisi pedal dideteksi oleh sensor, kemudian informasi tersebut dikirim ke ECU. Selanjutnya ECU menghitung kebutuhan udara berdasarkan berbagai parameter, seperti putaran mesin, suhu udara masuk, hingga beban mesin, sebelum menggerakkan motor elektrik pada throttle body.
-    </p>
-    
-    <p>
-    Dengan sistem ini, pembukaan throttle dapat disesuaikan secara lebih akurat sehingga mesin menjadi lebih halus, efisien, dan mudah diintegrasikan dengan berbagai fitur keselamatan seperti cruise control, traction control, hingga electronic stability control.
+    Keuntungannya? Mesin lebih presisi, lebih halus, efisiensi lebih baik, dan gampang diintegrasikan ke fitur-fitur modern kayak cruise control, traction control, dan electronic stability control.
     </p>
 
     <table>
@@ -356,66 +342,66 @@ export const throttleBodyArticle: Article = {
     
     </table>
     
-    <h2 id="penyebab-kotor">Mengapa Throttle Body Bisa Menjadi Kotor?</h2>
+    <h2 id="penyebab-kotor">Kenapa Throttle Body Bisa Kotor?</h2>
     <p>
-    Throttle body dilalui oleh udara setiap kali mesin bekerja. Meskipun udara telah melewati filter udara, dalam jangka waktu tertentu throttle body tetap dapat dipenuhi endapan yang mengganggu kelancaran aliran udara maupun pergerakan throttle plate.
-    </p>
-    
-    <p>
-    Berikut beberapa penyebab yang paling umum.
+    Setiap kali mesin hidup, udara terus lewat throttle body. Walau udaranya sudah disaring, lama-lama throttle body pasti kotor juga. Ada beberapa hal yang bikin throttle body cepat kotor:
     </p>
     
     <h3>1. Uap Oli dari Sistem PCV</h3>
     <p>
-    Penyebab paling umum adalah uap oli yang berasal dari sistem <em>Positive Crankcase Ventilation (PCV)</em>. Uap ini ikut terbawa ke saluran intake dan perlahan membentuk lapisan lengket pada throttle body. Seiring waktu, lapisan tersebut akan menangkap debu sehingga endapan menjadi semakin tebal.
+    Uap oli dari sistem <em>Positive Crankcase Ventilation (PCV)</em> dapat terbawa ke intake dan nempel, membentuk lapisan lengket di throttle body. Lama-lama, lapisan ini makin tebal karena nempel sama debu-debu.
     </p>
     
-    <h3>2. Filter Udara Tidak Optimal</h3>
+    <h3>2. Filter Udara Bermasalah</h3>
     <p>
-    Filter udara yang kotor, rusak, atau tidak terpasang dengan benar dapat mengurangi kemampuannya menyaring partikel debu. Akibatnya, lebih banyak kontaminan yang masuk ke saluran intake dan menempel pada throttle body.
+    Filter udara yang kotor, rusak, atau pasangnya nggak rapat nggak bisa nyaring debu secara maksimal. Akibatnya, lebih banyak kotoran ikut masuk ke throttle body.
     </p>
     
     <h3>3. Debu dan Polusi Udara</h3>
     <p>
-    Kendaraan yang sering digunakan di lingkungan berdebu atau padat lalu lintas cenderung mengalami penumpukan kotoran lebih cepat dibanding kendaraan yang beroperasi di lingkungan yang bersih.
+    Mobil yang sering jalan di area banyak debu atau macet-macetan biasanya throttle bodynya lebih cepat kotor.
     </p>
     
-    <h3>4. Interval Perawatan Terlalu Lama</h3>
+    <h3>4. Terlalu Lama Nggak Dirawat</h3>
     <p>
-    Throttle body merupakan komponen yang membutuhkan pemeriksaan berkala. Jika kendaraan digunakan dalam waktu lama tanpa inspeksi atau pembersihan sesuai rekomendasi pabrikan, endapan akan terus bertambah hingga memengaruhi performa mesin.
+    Throttle body butuh dicek rutin. Kalau mobil dipakai terus-menerus tanpa pengecekan atau bersihin sesuai saran pabrikan, kotoran makin numpuk dan akhirnya bikin performa mesin turun.
     </p>
 
     <h2 id="gejala">Gejala Throttle Body Kotor atau Bermasalah</h2>
     <p>
-    Throttle body yang kotor atau mengalami gangguan dapat menimbulkan berbagai gejala. Namun, penting untuk dipahami bahwa gejala berikut juga dapat disebabkan oleh komponen lain pada sistem mesin. Oleh karena itu, diagnosis yang tepat tetap diperlukan sebelum melakukan penggantian komponen.
+Throttle body yang kotor kadang langsung kelihatan gejalanya. Tapi, hati-hati, tanda-tanda di bawah bisa juga karena masalah lain. Tetap butuh diagnosis yang teliti.
+    </p>
+
+<p>
+Gejala-gejala umum:
     </p>
     
     <ul>
     
     <li>
-    <strong>Idle tidak stabil.</strong> Putaran mesin dapat naik turun karena aliran udara saat idle tidak sesuai dengan kebutuhan mesin.
+Idle naik turun sendiri, padahal lagi nggak injek gas,
+ </li>
+    
+    <li>
+Pedal gas terasa berat, respons loyo,
     </li>
     
     <li>
-    <strong>Respons pedal gas menurun.</strong> Kendaraan terasa kurang responsif ketika pedal gas diinjak.
+Mesin gampang mati waktu berhenti atau baru nyala,
     </li>
     
     <li>
-    <strong>Mesin mudah mati.</strong> Pada kondisi tertentu, mesin dapat mati ketika berhenti atau setelah dinyalakan.
+    Konsumsi bensin naik,
     </li>
     
     <li>
-    <strong>Konsumsi bahan bakar meningkat.</strong> ECU dapat memerintahkan pencampuran udara dan bahan bakar yang kurang optimal apabila aliran udara terganggu.
-    </li>
-    
-    <li>
-    <strong>Lampu Check Engine menyala.</strong> Pada beberapa kendaraan, ECU dapat mendeteksi ketidaksesuaian data dari sistem throttle sehingga menyalakan indikator Check Engine.
+    Lampu Check Engine nyala (pada beberapa kendaraan).
     </li>
     
     </ul>
     
     <blockquote>
-    <strong>Catatan AutoLogika.id :</strong> Gejala-gejala di atas tidak selalu berarti throttle body adalah penyebab utamanya. Sensor MAF, sensor MAP, sensor IAT, kebocoran vakum, maupun gangguan sistem pengapian juga dapat menimbulkan gejala yang serupa.
+    <strong>Catatan AutoLogika.id :</strong> gejala itu nggak selalu mutlak karena throttle body! Sensor-sensor, sistem pengapian, atau kebocoran vakum juga bisa bikin gejala mirip.
     </blockquote>
 
     <h2 id="membersihkan">
@@ -423,63 +409,59 @@ export const throttleBodyArticle: Article = {
     </h2>
     
     <p>
-    Throttle body tidak memerlukan pembersihan dalam interval yang benar-benar tetap. Kebutuhan pembersihan dipengaruhi oleh kondisi penggunaan kendaraan, kualitas udara di lingkungan sekitar, serta kondisi sistem intake dan sistem ventilasi mesin. Oleh karena itu, pemeriksaan visual lebih dianjurkan dibanding hanya berpatokan pada jarak tempuh.
+Interval membersihkan throttle body sering tergantung kondisi mobil, kualitas udara di lingkungan, dan sistem intake-nya. Jadi, mending cek visual langsung daripada cuma andalkan angka kilometer.
     </p>
     
     <p>
-    Apabila terlihat adanya endapan karbon atau lapisan kotoran yang mengganggu pergerakan throttle plate, throttle body dapat dibersihkan menggunakan cairan pembersih khusus (<em>throttle body cleaner</em>) sesuai prosedur yang direkomendasikan oleh pabrikan kendaraan.
+    Kalau throttle body kelihatan kotor atau ada endapan karbon yang mengganggu, bersihkan pakai cairan khusus throttle body cleaner dan ikuti prosedur pabrikan.
     </p>
     
     <h3 id="langkah-pembersihan">
-    Langkah Umum Pembersihan
+    Langkah Umum Membersihkan Throttle Body:
     </h3>
     
     <ol>
-    
-    <li>Matikan mesin dan lepaskan kunci kontak.</li>
-    <li>Buka saluran intake hingga throttle body terlihat.</li>
-    <li>Periksa apakah terdapat penumpukan karbon atau oli.</li>
-    <li>Semprotkan throttle body cleaner pada kain microfiber atau sesuai petunjuk produk.</li>
-    <li>Bersihkan endapan secara perlahan tanpa menggores permukaan throttle body.</li>
-    <li>Pasang kembali seluruh komponen dengan benar sebelum mesin dinyalakan.</li>
+    <li> Matikan mesin dan cabut kunci kontak,</li>
+    <li> Buka saluran intake sampai throttle body kelihatan,</li>
+    <li> Periksa ada nggak endapan karbon atau oli,</li>
+    <li> Semprot throttle body cleaner ke kain microfiber,</li>
+    <li> Bersihkan pelan-pelan supaya nggak ngerusak permukaan throttle body,</li>
+	<li> atau semprotkan langsung ke arah throttle body dengan hati-hati,</li>
+    <li> Pasang lagi semua komponen sebelum menyalakan mesin.</li>
     </ol>
 
     <blockquote>
 
-    <strong>Perhatian</strong><br><br>
-    Pada kendaraan yang menggunakan <strong>Electronic Throttle Body (ETB)</strong>, hindari membuka throttle plate secara paksa apabila prosedur pabrikan tidak mengizinkannya. Tindakan tersebut dapat merusak mekanisme atau motor penggerak throttle body.
+    <strong> Penting!</strong><br><br>
+Di mobil dengan <strong>Electronic Throttle Body (ETB)</strong>, jangan paksa buka throttle plate kalau nggak sesuai prosedur pabrikan — bisa-bisa motor elektroniknya rusak.
     
     </blockquote>
 
     <h2 id="kalibrasi">
-    Apakah Throttle Body Perlu Dikalibrasi Setelah Dibersihkan?
+Perlu Kalibrasi Throttle Body Setelah Dibersihkan?
     </h2>
     <p>
-    Jawabannya adalah <strong>tergantung jenis kendaraan dan prosedur yang ditetapkan oleh pabrikan</strong>. Pada sebagian kendaraan, ECU dapat menyesuaikan kembali posisi throttle secara otomatis setelah beberapa kali siklus pengoperasian mesin.
+    Jawabannya: tergantung tipe mobil dan aturan pabrikan. Ada mobil yang ECUnya bisa langsung nyesuaiin posisi throttle sendiri, ada juga yang butuh proses idle relearn atau throttle relearn via alat diagnosis. Pokoknya, ikuti selalu prosedur servis sesuai tipe mobil.
     </p>
     
     <p>
-    Namun, pada kendaraan lain mungkin diperlukan proses <em>idle relearn</em>, <em>throttle relearn</em>, atau prosedur kalibrasi menggunakan alat diagnosis sesuai petunjuk pabrikan. Oleh karena itu, selalu ikuti prosedur servis yang sesuai dengan merek dan model kendaraan.
-    </p>
-    
-    <p>
-    Apabila setelah pembersihan putaran idle menjadi tidak stabil atau muncul lampu Check Engine, sebaiknya lakukan pemeriksaan lebih lanjut untuk memastikan apakah kendaraan memerlukan proses relearn atau terdapat penyebab lain yang belum teratasi.
+    Kalau setelah dibersihkan idle jadi ngaco atau lampu Check Engine nyala, cek lagi — mungkin perlu proses relearn atau ada penyebab lain yang harus diatasi.
     </p>
 
     <h2 id="kesalahan">
-    Kesalahan yang Sering Dilakukan Saat Membersihkan Throttle Body
+    Kesalahan Umum Saat Membersihkan Throttle Body
     </h2>
     <p>
-    Beberapa kesalahan saat membersihkan throttle body justru dapat menimbulkan masalah baru. Berikut beberapa di antaranya.
+    Beberapa kesalahan yang sering bikin masalah baru pas bersihin throttle body:
     </p>
     
     <ul>
     
-    <li>Menggunakan benda kasar yang dapat menggores permukaan throttle body.</li>
-    <li>Menggunakan cairan yang tidak dirancang untuk membersihkan throttle body.</li>
-    <li>Membuka throttle plate secara paksa tanpa mengikuti prosedur pabrikan.</li>
-    <li>Tidak memasang kembali saluran intake dengan rapat sehingga terjadi kebocoran udara.</li>
-    <li>Langsung menyimpulkan throttle body sebagai penyebab masalah tanpa melakukan diagnosis terhadap komponen lain.</li>
+    <li> Pakai benda kasar atau sikat kawat, akhirnya throttle body jadi baret,</li>
+    <li> Pakai cairan sembarangan (bukan throttle body cleaner),</li>
+    <li> Paksa buka throttle plate padahal pabrikan nggak nyaranin,</li>
+    <li> Pasang intake nggak rapat, jadi ada kebocoran udara,</li>
+    <li> Baru bersihin throttle body tapi langsung menuduh bagian itu sumber masalah, padahal bisa jadi ada komponen lain yang rusak.</li>
     
     </ul>
 
@@ -487,19 +469,19 @@ export const throttleBodyArticle: Article = {
     Kesimpulan
     </h2>
     <p>
-    Throttle body merupakan salah satu komponen penting dalam sistem air intake yang bertugas mengatur jumlah udara yang masuk ke mesin. Besar kecilnya bukaan throttle body menentukan banyaknya udara yang tersedia untuk proses pembakaran sehingga sangat berpengaruh terhadap performa, efisiensi bahan bakar, dan kestabilan putaran mesin.
+Throttle body itu kunci di sistem air intake mobil. Dia yang ngatur berapa banyak udara ke mesin. Bukaan throttle body benar-benar mempengaruhi tenaga, keiritan bensin, dan rpm mesin.
     </p>
     
     <p>
-    Pada kendaraan modern, throttle body bekerja bersama ECU dan berbagai sensor seperti sensor MAF, sensor IAT, maupun sensor MAP untuk memastikan kebutuhan udara selalu sesuai dengan kondisi mesin. Oleh karena itu, gangguan pada throttle body maupun komponen pendukungnya dapat memengaruhi kinerja mesin secara keseluruhan.
+    Di mobil modern, throttle body selalu kerja bareng ECU serta sensor-sensor lain supaya suplai udara selalu pas. Makanya, kalau throttle body atau sensor pendukungnya bermasalah, performa mesin langsung terasa turun.
     </p>
     
     <p>
-    Meskipun throttle body dapat mengalami penumpukan kotoran seiring waktu, perawatan sebaiknya dilakukan sesuai kondisi kendaraan dan mengikuti prosedur yang direkomendasikan oleh pabrikan. Selain itu, diagnosis yang tepat tetap diperlukan karena gejala yang muncul tidak selalu disebabkan oleh throttle body.
+    Biar throttle body awet, rawat sesuai saran pabrikan. Jangan asal bongkar, dan gejala yang muncul belum tentu pasti throttle body juga — selalu cek dulu sebelum memvonis.
     </p>
     
     <p>
-    Dengan memahami cara kerja throttle body, pemilik kendaraan dapat lebih mudah mengenali gejala gangguan, melakukan perawatan secara tepat, serta memahami hubungan throttle body dengan komponen lain dalam sistem air intake.
+    Dengan ngerti cara kerja throttle body, kamu lebih mudah kenali tanda-tanda kerusakan, bisa merawat lebih baik, dan paham hubungan throttle body sama komponen Air Intake lainnya.
     </p>
 
     <h2 id="faq">
@@ -507,41 +489,42 @@ export const throttleBodyArticle: Article = {
     </h2>
     
     <h3>
-    Apakah throttle body harus dibersihkan secara berkala?
+    Haruskah throttle body dibersihkan secara rutin?
     </h3>
     <p>
-    Throttle body tidak memiliki interval pembersihan yang berlaku untuk semua kendaraan. Pemeriksaan visual dan rekomendasi pabrikan merupakan acuan yang lebih baik dibanding hanya berpatokan pada jarak tempuh.
+    Nggak ada patokan kilometer tertentu. Saran terbaik tetap cek visual dan ikuti anjuran pabrikan.
     </p>
     
     <h3>
-    Apakah throttle body yang kotor dapat menyebabkan konsumsi bahan bakar meningkat?
+    Throttle body kotor bikin BBM boros?
     </h3>
     <p>
-    Throttle body yang kotor dapat mengganggu aliran udara sehingga ECU harus menyesuaikan campuran udara dan bahan bakar. Dalam kondisi tertentu hal ini dapat memengaruhi efisiensi bahan bakar, meskipun penyebab konsumsi BBM meningkat tidak selalu berasal dari throttle body.
+    Bisa, karena aliran udara terganggu, ECU bisa atur campuran bahan bakar jadi nggak optimal. Tapi, perlu diingat: konsumsi BBM boros nggak melulu karena throttle body aja.
     </p>
     
     <h3>
-    Apakah semua throttle body menggunakan kabel gas?
+    Apakah semua throttle body masih pakai kabel?
     </h3>
     <p>
-    Tidak. Sebagian besar mobil modern telah menggunakan Electronic Throttle Body (ETB) yang dikendalikan oleh ECU melalui motor elektrik, sedangkan kendaraan yang lebih lama umumnya masih menggunakan kabel gas.
+    Nggak semua. Mobil zaman sekarang kebanyakan sudah pakai Electronic Throttle Body (ETB) yang dikendalikan ECU. Mobil tua umumnya masih pakai kabel.
     </p>
     
     <h3>
-    Apakah throttle body yang kotor dapat menyebabkan mesin brebet?
+    Throttle body kotor bikin mesin brebet?
     </h3>
     <p>
-    Bisa. Namun gejala tersebut juga dapat disebabkan oleh komponen lain seperti sensor MAF, sensor MAP, sensor IAT, sistem pengapian, maupun sistem bahan bakar. Oleh karena itu diperlukan diagnosis sebelum melakukan penggantian komponen.
+    Bisa, tapi nggak selalu. Sensor, sistem pengapian, dan sistem bahan bakar juga bisa jadi penyebab. Diagnosis dulu sebelum ganti.
     </p>
     
     <h3>
-    Apakah setelah membersihkan throttle body perlu dilakukan reset ECU?
+    Setelah bersihin throttle body, perlu reset ECU?
     </h3>
     <p>
-    Tidak selalu. Pada sebagian kendaraan ECU dapat menyesuaikan kembali secara otomatis, sedangkan pada kendaraan lain mungkin diperlukan prosedur relearn atau kalibrasi sesuai petunjuk pabrikan.
+    Nggak selalu. Ada mobil yang ECUnya langsung menyesuaikan otomatis, ada juga yang butuh prosedur relearn atau kalibrasi. Ikuti aja petunjuk pabrikan.
     </p>
 
     `,
+
 
 // =====================================================
 // KNOWLEDGE BOX
