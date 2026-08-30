@@ -101,45 +101,45 @@ export const filterUdaraMobilArticle: Article = {
     <h2 id="pendahuluan">Pendahuluan</h2>
     
     <p>
-    Setiap kali mesin mobil bekerja, udara dari lingkungan sekitar akan dihisap masuk ke dalam sistem <em>Air Intake</em>. Udara tersebut merupakan salah satu unsur utama yang dibutuhkan dalam proses pembakaran bersama bahan bakar. Tanpa pasokan udara yang cukup dan bersih, mesin tidak dapat menghasilkan tenaga secara optimal.
+    Setiap kali mesin mobil menyala, udara dari luar langsung terhisap masuk ke sistem <em>Air Intake</em>. Udara ini salah satu kebutuhan utama dalam proses pembakaran bersama bahan bakar. Tanpa udara yang cukup dan bersih, tenaga mesin nggak bakal optimal.
     </p>
 
     <p>
-    Namun, udara yang kita hirup setiap hari tidak pernah benar-benar bersih. Debu, pasir halus, serbuk tumbuhan, jelaga, hingga partikel kecil lainnya ikut terbawa oleh aliran udara. Jika seluruh partikel tersebut langsung masuk ke dalam mesin, komponen-komponen pada sistem Air Intake berpotensi menjadi lebih cepat kotor, bahkan dapat mempercepat keausan pada beberapa bagian.
+    Sayangnya, udara yang kita hirup sehari-hari nggak pernah benar-benar bersih. Ada debu, pasir halus, serbuk tumbuhan, jelaga, plus partikel kecil lain yang mengambang dan ikut terbawa aliran udara. Kalau semua kotoran itu masuk tanpa penyaringan, komponen Air Intake bisa cepat kotor dan risiko aus juga makin besar.
     </p>
 
     <p>
-    Untuk mencegah hal tersebut, setiap kendaraan dilengkapi <em>filter udara</em> yang berfungsi sebagai penyaring pertama sebelum udara mencapai sensor MAF, throttle body, intake manifold, hingga ruang bakar. Meskipun bentuknya sederhana dan sering kali luput dari perhatian, filter udara memiliki peran yang sangat penting dalam menjaga kebersihan seluruh sistem Air Intake.
+    Nah, supaya hal itu nggak terjadi, pabrikan membekali setiap mobil dengan filter udara. Komponen ini jadi penyaring pertama sebelum udara masuk ke sensor MAF, throttle body, intake manifold, sampai ke ruang bakar. Walaupun kelihatan sepele dan kadang suka terlupakan, filter udara punya peranan krusial buat menjaga kebersihan sistem Air Intake.
     </p>
 
     <p>
-    Pada artikel ini kita akan mempelajari mengapa filter udara menjadi garis pertahanan pertama dalam sistem Air Intake, bagaimana cara kerjanya, apa yang terjadi jika filter udara tidak bekerja dengan baik, serta bagaimana cara merawatnya agar tetap berfungsi secara optimal.
+    Di artikel ini, kita bakal bahas kenapa filter udara jadi garda terdepan di sistem Air Intake, gimana cara kerjanya, apa yang bisa terjadi kalau dia bermasalah, dan gimana cara merawatnya supaya tetap berfungsi maksimal.
     </p>
 
-    <h2 id="mengapa-mesin-membutuhkan-udara-yang-bersih">Mengapa Mesin Membutuhkan Udara yang Bersih?</h2>
+    <h2 id="mengapa-mesin-membutuhkan-udara-yang-bersih"> Mengapa Mesin Butuh Udara Bersih?</h2>
     
     <p>
-    Singkatnya, mesin membutuhkan udara yang bersih agar proses pembakaran dapat berlangsung dengan baik sekaligus membantu menjaga komponen sistem Air Intake tetap dalam kondisi optimal.
-    </p>
-    
-    <p>
-    Banyak orang mengetahui bahwa mesin membutuhkan bahan bakar untuk bekerja. Namun, tidak semua menyadari bahwa udara memiliki peran yang sama pentingnya. Pada mesin bensin modern, udara dan bahan bakar harus dicampur dengan perbandingan tertentu agar proses pembakaran dapat menghasilkan tenaga secara efisien.
+    Intinya, mesin perlu udara bersih supaya pembakaran berjalan baik dan komponen Air Intake tetap sehat.
     </p>
     
     <p>
-    Udara yang masuk ke mesin berasal langsung dari lingkungan sekitar. Artinya, setiap kali kendaraan digunakan, mesin juga menghirup debu, pasir halus, serbuk tumbuhan, jelaga, hingga partikel lain yang melayang di udara. Jumlah partikel tersebut dapat meningkat ketika kendaraan sering digunakan di jalan berdebu, area proyek, atau lingkungan dengan kualitas udara yang kurang baik.
+    Orang kebanyakan tahu kalau mesin butuh bahan bakar. Tapi ada yang lupa, udara nggak kalah pentingnya. Di mesin bensin modern, udara dan bahan bakar harus dicampur dengan perbandingan pas supaya hasil pembakaran efisien.
+    </p>
+    
+    <p>
+    Karena udara yang dipakai diambil langsung dari luar, mesin selalu menghisap debu, pasir, polen, hingga partikel lainnya—apalagi kalau mobil dipakai di daerah berdebu, dekat proyek, atau di lokasi dengan udara kurang bagus.
     </p>
 
     <p>
-    Apabila partikel-partikel tersebut masuk tanpa penyaringan, kotoran dapat menumpuk pada komponen sistem Air Intake seperti sensor MAF dan throttle body. Dalam jangka panjang, kondisi ini dapat memengaruhi pembacaan sensor, mengganggu aliran udara, dan menyebabkan sistem bekerja tidak seoptimal yang dirancang oleh pabrikan.
+    Kalau semua partikel ini dibiarkan masuk, kotoran bisa menumpuk di komponen Air Intake seperti sensor MAF dan throttle body. Dalam jangka panjang, sensor bisa kacau, aliran udara terganggu, dan performa mesin bakal turun dari standarnya.
     </p>
 
     <p>
-    Karena itulah mesin membutuhkan sebuah komponen yang mampu menyaring udara sebelum udara tersebut memasuki sistem Air Intake. Tugas inilah yang dilakukan oleh filter udara sebagai garis pertahanan pertama sebelum udara melanjutkan perjalanannya menuju komponen-komponen berikutnya.
+    Jadi, mesin perlu filter udara yang bisa menyaring semua partikel itu sejak awal. Filter udara ini jadi tameng utama sebelum udara masuk ke komponen berikutnya.
     </p>
 
     <p>
-    <em>Singkatnya, kualitas udara yang masuk ke mesin tidak hanya memengaruhi proses pembakaran, tetapi juga membantu menjaga kebersihan dan kinerja seluruh komponen pada sistem Air Intake.</em>
+    <em> Singkatnya, kualitas udara yang masuk ke mesin nggak cuma ngaruh ke pembakaran, tapi juga bantu jagain semua komponen Air Intake tetap bersih dan awet.</em>
     </p>
 
     <h2 id="apa-itu-filter-udara?">Apa Itu Filter Udara Mobil?</h2>
@@ -150,81 +150,77 @@ export const filterUdaraMobilArticle: Article = {
     </figure>
 
     <p>
-    Filter udara adalah komponen pada sistem Air Intake yang berfungsi menyaring partikel kotor dari udara sebelum udara tersebut masuk ke mesin.
+    Filter udara bertugas menyaring partikel kotor dari udara sebelum masuk ke mesin.
     </p>
     
     <p>
-    Pada sebagian besar mobil modern, filter udara ditempatkan di dalam <em>air cleaner box</em> atau rumah filter udara. Komponen ini berada di jalur masuk udara sehingga seluruh udara dari luar harus melewatinya terlebih dahulu sebelum menuju sensor MAF atau throttle body, tergantung desain sistem yang digunakan.
+    Hampir di semua mobil modern, posisi filter udara ada di dalam air cleaner box, letaknya di jalur masuk udara. Semua udara dari luar wajib melewati filter ini sebelum sampai ke sensor MAF atau throttle body—tergantung dari sistem masing-masing mobil.
     </p>
     
     <p>
-    Media penyaring pada filter udara dirancang untuk menahan debu, pasir halus, serbuk tumbuhan, dan partikel lain yang terbawa udara, sekaligus tetap memungkinkan udara mengalir dalam jumlah yang dibutuhkan mesin. Karena itu, filter udara harus mampu menyeimbangkan dua fungsi sekaligus, yaitu menyaring kotoran dan menjaga aliran udara tetap lancar.
+    Bagian penyaring di filter udara didesain supaya bisa menahan debu, pasir, polen, dan partikel kecil lain, tapi tetap ngalirin udara secukupnya untuk mesin. Filter harus mampu menyeimbangkan dua fungsi: menahan kotoran dan menjaga aliran udara tetap lancar.
     </p>
 
     <p>
-    Meskipun bentuk dan bahan filter udara dapat berbeda pada setiap kendaraan, prinsip kerjanya tetap sama, yaitu menyaring udara sebelum udara memasuki komponen-komponen lain dalam sistem Air Intake.
+    Walaupun bentuk dan bahan filter udara beda-beda di setiap mobil, prinsip kerjanya selalu sama: saring dulu, baru terusin udara ke bagian lain dalam sistem Air Intake.
     </p>
     
     <p>
-    <em>Singkatnya, filter udara merupakan pintu masuk sekaligus penyaring pertama yang memastikan udara yang menuju sistem Air Intake memiliki kualitas yang lebih bersih.</em>
+    <em> Intinya, filter udara itu pintu gerbang sekaligus penjaga utama udara bersih buat mesin. Dan jangan salah, air cleaner box itu kotaknya, sementara filter udaranya adalah penyaringnya.</em>
     </p>
     
     <blockquote>
     <strong>📖 Istilah Otomotif :</strong> Air Cleaner Box adalah rumah tempat filter udara dipasang. Filter udara adalah elemen penyaringnya, sedangkan air cleaner box adalah wadahnya.
     </blockquote>
 
-    <h2 id="garis-pertahanan">Mengapa Filter Udara Menjadi Garis Pertahanan Pertama dalam Sistem Air Intake?</h2>
+    <h2 id="garis-pertahanan"> Kenapa Filter Udara Jadi Garda Terdepan di Sistem Air Intake?</h2>
     
     <p>
-    Filter udara menjadi garis pertahanan pertama karena seluruh udara yang akan masuk ke mesin harus melewati komponen ini terlebih dahulu. Dengan menyaring partikel kotor sejak awal, filter udara membantu melindungi komponen-komponen lain dalam sistem Air Intake.
-    </p>
-    
-    <p>
-    Pada sistem Air Intake, posisi filter udara berada di bagian paling awal jalur masuk udara. Artinya, sebelum udara mencapai sensor MAF, throttle body, intake manifold, hingga ruang bakar, udara tersebut harus melewati media penyaring yang terdapat pada filter udara. Posisi inilah yang menjadikan filter udara sebagai komponen pertama yang bertugas menjaga kualitas udara yang masuk ke mesin.
-    </p>
-
-    <p>
-    Saat kendaraan digunakan, udara yang masuk dapat membawa berbagai partikel seperti debu, pasir halus, serbuk tumbuhan, jelaga, atau kotoran lain yang melayang di udara. Jika partikel-partikel tersebut dibiarkan masuk tanpa penyaringan, kotoran dapat menumpuk pada komponen-komponen setelah filter udara dan berpotensi memengaruhi kinerjanya seiring waktu.
-    </p>
-
-    <p>
-    Dengan menyaring sebagian besar partikel sejak awal, filter udara membantu menjaga sensor MAF tetap lebih bersih sehingga pembacaan aliran udara dapat berlangsung dengan baik. Selain itu, throttle body dan saluran intake juga menjadi lebih terlindungi dari penumpukan kotoran yang dapat mengganggu aliran udara menuju mesin.
-    </p>
-
-    <p>
-    Meskipun filter udara tidak dapat menyaring seluruh partikel yang sangat kecil, komponen ini mampu mengurangi jumlah kotoran yang masuk secara signifikan. Oleh karena itu, kondisi filter udara memiliki pengaruh penting terhadap kebersihan seluruh sistem Air Intake.
-    </p>
-
-    <p>
-    <em>Singkatnya, semakin baik filter udara menjalankan fungsinya, semakin besar perlindungan yang diberikan kepada komponen-komponen di belakangnya dalam sistem Air Intake.</em>
-    </p>
-
-    <h2 id="bagaimana-cara-kerja">Bagaimana Cara Kerja Filter Udara?</h2>
-    <p>
-    Filter udara bekerja dengan menyaring debu dan partikel dari udara luar sebelum udara tersebut melanjutkan perjalanannya ke komponen lain dalam sistem Air Intake.
+    Filter udara jadi garda pertama karena semua udara wajib melewati dia dulu sebelum masuk ke mesin. Jadi, sejak dari awal, filter udara langsung melindungi semua komponen Air Intake lain di belakangnya.
     </p>
     
     <p>
-    Setiap kali mesin hidup, piston yang bergerak turun akan menciptakan kevakuman di dalam silinder. Kevakuman ini menyebabkan udara dari luar terhisap masuk melalui saluran Air Intake. Sebelum udara mencapai mesin, udara harus melewati filter udara yang berada di dalam <em>air cleaner box</em>.
+    Dalam sistem Air Intake, filter ini memang dipasang di urutan terdepan jalur udara. Udara harus lewat saringan filter dulu sebelum sampai ke sensor MAF, throttle body, intake manifold, lalu ruang bakar.
     </p>
 
     <p>
-    Media penyaring pada filter udara dirancang memiliki pori-pori yang mampu menahan sebagian besar debu dan partikel kotor, tetapi tetap memungkinkan udara mengalir dalam jumlah yang dibutuhkan mesin. Dengan demikian, udara yang keluar dari filter memiliki kualitas yang lebih bersih sebelum diteruskan ke komponen berikutnya.
+    Setiap kali mobil dipakai, udara masuk bawa banyak partikel—kalau nggak disaring, semua itu bisa bikin kotoran numpuk di komponen-komponen berikutnya. Ujung-ujungnya, performa mesin turun.
     </p>
 
     <p>
-    Setelah melewati filter udara, udara akan menuju sensor MAF (pada kendaraan yang menggunakan sensor MAF) untuk diukur jumlah alirannya. Informasi tersebut kemudian digunakan oleh ECU untuk membantu menentukan jumlah bahan bakar yang sesuai. Selanjutnya, udara melewati throttle body, masuk ke intake manifold, kemudian menuju katup intake, dan akhirnya masuk ke ruang bakar untuk digunakan dalam proses pembakaran.
+    Dengan menyaring partikel sejak awal, filter udara menjaga sensor MAF tetap lebih bersih (bacaannya jadi akurat) dan saluran intake juga nggak gampang tertutup kotoran. Meski filter udara nggak bisa saring partikel super kecil seratus persen, setidaknya jumlah kotoran yang masuk sudah jauh berkurang.
     </p>
 
     <p>
-    Selama filter udara masih dalam kondisi baik, aliran udara tetap lancar dan sebagian besar partikel kotor dapat tertahan. Namun, seiring waktu debu akan menumpuk pada media filter. Ketika penumpukan semakin banyak, hambatan terhadap aliran udara dapat meningkat sehingga filter udara perlu diperiksa dan diganti sesuai kondisi atau rekomendasi pabrikan.
+    <em> Jadi, makin bagus kondisi filter udara, makin aman juga komponen mesin yang lain.</em>
+    </p>
+
+    <h2 id="bagaimana-cara-kerja"> Cara Kerja Filter Udara</h2>
+    <p>
+    Kerja filter udara sederhana: dia saring debu dan kotoran dari udara sebelum lanjut ke bagian lain Air Intake.
+    </p>
+    
+    <p>
+    Saat mesin hidup, piston turun, tercipta kevakuman. Udara dari luar terhisap lewat saluran Air Intake, dan sebelum masuk mesin, harus lewat filter di <em>air cleaner box</em>.
     </p>
 
     <p>
-    <em>Singkatnya, filter udara tidak hanya menyaring udara, tetapi juga menjadi awal dari perjalanan udara menuju seluruh sistem Air Intake hingga akhirnya masuk ke ruang bakar.</em>
+    Bagian penyaring filter punya pori-pori yang cukup rapat buat tahan debu, tapi tetap longgar agar udara bisa mengalir untuk mesin. Udara yang sudah lolos dari filter baru diterusin ke komponen berikutnya.
     </p>
 
-    <h2 id="apa-yang-terjadi">Apa yang Terjadi Jika Filter Udara Tidak Bekerja dengan Baik?</h2>
+    <p>
+    Setelah melewati filter udara, udara lanjut ke sensor MAF (kalau ada), supaya ECU tahu jumlah pastinya. Habis itu, masuk ke throttle body, lalu intake manifold, baru ke ruang bakar.
+    </p>
+
+    <p>
+Selama filter masih bagus, udara ngalir lancar dan kotoran ke-blok di filter. Tapi, makin lama dipakai, debu makin banyak yang nyangkut, filter jadi mampet dan aliran udara berkurang. Itu sebabnya filter harus rutin dicek, dibersihkan, atau diganti sesuai saran pabrik.
+    </p>
+
+    <p>
+    <em> Kesimpulannya, filter udara adalah tahap awal perjalanan udara dari lingkungan sampai masuk ke ruang bakar.</em>
+    </p>
+
+    <h2 id="apa-yang-terjadi"> Apa yang Terjadi Kalau Filter Udara Bermasalah?</h2>
     
     <figure>
     <img src="/images/articles/roadmaps/003-filter-udara/R002-ilustrasi-letak-filter.webp" alt="Roadmap pembelajaran filter udara">
@@ -232,80 +228,80 @@ export const filterUdaraMobilArticle: Article = {
     </figure>
 
     <p>
-    Filter udara yang kotor, rusak, atau tidak terpasang dengan benar dapat mengurangi kemampuannya dalam menyaring udara maupun menjaga kelancaran aliran udara menuju mesin.
+    Filter udara yang kotor, rusak, atau nggak terpasang rapat bakal mengurangi kemampuannya menyaring dan memperlambat aliran udara ke mesin.
     </p>
     
     <p>
-    Seiring pemakaian kendaraan, debu dan partikel yang tertahan pada media filter akan terus bertambah. Hal ini merupakan proses yang normal karena memang itulah tugas utama filter udara. Namun, apabila jumlah kotoran sudah terlalu banyak, kemampuan filter untuk mengalirkan udara secara optimal dapat mulai berkurang.
+    Semakin lama mobil dipakai, makin banyak kotoran yang menumpuk di filter—wajar, itu memang tugas filter. Tapi kalau udah kelewat kotor, udara yang lewat jadi terhambat.
     </p>
 
     <p>
-    Ketika aliran udara menjadi lebih terbatas, mesin mungkin tidak memperoleh udara sebanyak yang dibutuhkan pada kondisi tertentu. Pada kendaraan modern, ECU akan berusaha menyesuaikan campuran udara dan bahan bakar berdasarkan informasi dari sensor-sensor yang tersedia. Meskipun demikian, jika hambatan aliran udara sudah cukup besar, performa mesin dapat ikut terpengaruh.
+    Saat udara masuk lebih sedikit, mesin bisa terasa “ngos-ngosan,” terutama di rpm tinggi atau saat butuh tenaga ekstra. Di mobil modern, ECU memang bakal menyesuaikan campuran udara-bensin, tapi tetap nggak bisa menutupi hambatan yang kebangetan—hasilnya, performa turun.
     </p>
 
     <p>
-    Selain mengurangi aliran udara, filter udara yang rusak atau sobek juga memiliki risiko lain. Partikel debu yang seharusnya tertahan dapat lolos menuju sensor MAF, throttle body, intake manifold, hingga ruang bakar. Dalam jangka panjang, kondisi ini dapat mempercepat penumpukan kotoran pada komponen-komponen tersebut.
+    Kalau filternya robek atau rusak, malah repot. Kotoran yang harusnya tertangkap filter bisa lolos terus masuk ke sensor MAF, throttle body, intake manifold, bahkan ke ruang bakar. Lama-lama, komponen jadi kotor dan gampang rusak.
     </p>
 
     <p>
-    Beberapa gejala yang dapat muncul akibat filter udara yang sudah sangat kotor atau bermasalah antara lain:
+    Ciri-ciri filter udara bermasalah bisa dirasakan sendiri, misalnya:
     </p>
 
         <ul>
         
-        <li>Akselerasi terasa kurang responsif.</li>
+        <li> Mesin terasa kurang responsif saat digas.</li>
         
-        <li>Konsumsi bahan bakar dapat meningkat pada kondisi tertentu.</li>
+        <li> Konsumsi BBM jadi boros di kondisi tertentu.</li>
         
-        <li>Tenaga mesin terasa berkurang, terutama saat membutuhkan aliran udara yang lebih besar.</li>
+        <li> Tenaga turun, apalagi saat butuh akselerasi.</li>
         
-        <li>Filter terlihat penuh debu atau berubah warna secara signifikan saat diperiksa.</li>
+        <li> Filter kelihatan kotor banget atau warnanya berubah drastis waktu dicek.</li>
         
         </ul>
         
     <p>
-    Perlu diingat bahwa gejala-gejala tersebut tidak selalu disebabkan oleh filter udara. Banyak faktor lain yang juga dapat memengaruhi performa mesin, seperti kondisi sensor, sistem pengapian, sistem bahan bakar, atau perawatan kendaraan secara keseluruhan. Oleh karena itu, pemeriksaan secara menyeluruh tetap diperlukan sebelum menarik kesimpulan.
+    Tapi, jangan buru-buru nuduh filter udara penyebabnya. Masalah sensor, sistem pengapian, atau bahan bakar juga bisa bikin gejala kayak gitu. Jadi, cek mobil secara menyeluruh sebelum ambil keputusan.
     </p>
 
     <p>
-    <em>Singkatnya, filter udara yang tidak bekerja dengan baik dapat mengurangi kualitas maupun jumlah udara yang masuk ke mesin, sehingga kebersihan dan kinerja sistem Air Intake berpotensi ikut terpengaruh.</em>
+    <em> Singkatnya, filter udara yang rusak atau kotor bikin mesin nggak dapat udara dengan kualitas dan jumlah yang ideal, dan sistem Air Intake jadi gampang bermasalah.</em>
     </p>
 
     <blockquote>
-    <strong>⚠️ Kesalahan Umum :</strong> Banyak orang menganggap setiap penurunan performa mesin pasti disebabkan oleh filter udara yang kotor. Padahal, gejala serupa juga dapat disebabkan oleh masalah pada sensor, sistem pengapian, atau sistem bahan bakar.
+    <strong>⚠️ Kesalahan Umum :</strong> Banyak orang ngira tiap kali mesin terasa lemah, pasti gara-gara filter udara. Padahal, bisa juga karena sensor, pengapian, atau bahan bakar yang bermasalah.
     </blockquote>
 
     <h2 id="cara-merawat">Bagaimana Cara Merawat Filter Udara?</h2>
     
     <p>
-    Perawatan filter udara dilakukan dengan memeriksa kondisinya secara berkala dan menggantinya sesuai rekomendasi pabrikan atau ketika filter sudah tidak mampu bekerja secara optimal.
+    Merawat filter udara itu simpel: cek rutin, bersihkan atau ganti sesuai petunjuk pabrik.
     </p>
 
     <p>
-    Filter udara merupakan salah satu komponen yang secara alami akan menumpuk debu selama digunakan. Oleh karena itu, pemeriksaan rutin menjadi bagian penting dari perawatan sistem Air Intake. Pada saat servis berkala, filter udara sebaiknya diperiksa untuk memastikan tidak terdapat penumpukan kotoran yang berlebihan, kerusakan pada media filter, atau pemasangan yang kurang rapat.
+    Filter udara pasti akan menumpuk debu selama dipakai. Karena itu, cek filter tiap servis berkala buat pastikan nggak kebanyakan kotoran, tidak rusak, dan terpasang rapat. Kalau tipe filter sekali pakai, langsung ganti begitu udah waktunya. Kalau filter reusable, bersihkan sesuai petunjuk produsen.
     </p>
 
     <p>
-    Beberapa jenis filter udara dirancang untuk sekali pakai sehingga harus diganti ketika sudah kotor atau mencapai batas masa pakainya. Sementara itu, terdapat pula filter udara jenis tertentu yang dapat dibersihkan sesuai petunjuk produsennya. Karena setiap jenis filter memiliki karakteristik yang berbeda, selalu ikuti prosedur perawatan yang direkomendasikan oleh pabrikan kendaraan maupun produsen filter.
+    Setiap kendaraan bisa beda prosedur dan tipenya—pokoknya, selalu ikuti buku manual dari pabrikan.
     </p>
 
     <p>
-    Selain memeriksa kondisi filter, pastikan air cleaner box tertutup rapat setelah proses pemeriksaan atau penggantian. Penutup yang tidak terpasang dengan benar dapat menyebabkan udara masuk tanpa melewati media filter sehingga fungsi penyaringan menjadi tidak optimal.
+    Selain kondisi filter, cek juga air cleaner box-nya ditutup rapat. Kalau nggak, udara bisa nyelonong masuk tanpa disaring dulu.
     </p>
     
     <p>
-    Jika kendaraan sering digunakan di lingkungan yang berdebu, jalan tanah, atau area proyek, interval pemeriksaan filter udara mungkin perlu dilakukan lebih sering dibandingkan kendaraan yang digunakan di lingkungan dengan udara relatif bersih.
+    Buat yang sering lewat jalan berdebu, off-road, atau daerah proyek, sebaiknya periksa filter lebih sering dibanding mobil yang hanya keliling kota.
     </p>
     
     <p>
-    <em>Singkatnya, pemeriksaan berkala dan penggantian filter udara sesuai rekomendasi merupakan langkah sederhana yang membantu menjaga kebersihan serta kinerja sistem Air Intake dalam jangka panjang.</em>
+    <em> Kesimpulannya, filter udara itu komponen kecil tapi penting banget. Rajin cek dan ganti filter bisa menjaga performa mesin dalam jangka panjang.</em>
     </p>
 
     <blockquote>
-    <strong>🔧 Tips Perawatan :</strong> Hindari membersihkan filter udara sekali pakai menggunakan udara bertekanan tinggi. Pada beberapa jenis filter, cara ini dapat merusak media penyaring dan mengurangi efektivitasnya. Selalu ikuti petunjuk pabrikan kendaraan atau produsen filter.
+    <strong>🔧 Tips Perawatan :</strong> Jangan semprot filter sekali pakai pakai angin dari kompresor! Bisa merusak bagian penyaring. Selalu lihat buku manual atau petunjuk produsen.
     </blockquote>
 
-    <h3>Bagaimana Memilih Filter Udara yang Tepat?</h3>
+    <h3> Cara Memilih Filter Udara yang Tepat</h3>
     
     <figure class="article-diagram">
 
@@ -320,37 +316,29 @@ export const filterUdaraMobilArticle: Article = {
     </figure>
 
     <p>
-    Memilih filter udara yang tepat tidak hanya mempertimbangkan harga atau merek, tetapi juga kesesuaian dengan spesifikasi kendaraan, kualitas penyaringan, serta kebutuhan penggunaan sehari-hari.
+Pilih filter udara bukan cuma lihat harga dan merek, tapi juga lihat kesesuaian filter dengan spek mobil, kualitas penyaringan, dan kebutuhan harian kamu.
     </p>
     
     <p>
-    Secara umum, filter udara yang tersedia di pasaran dapat dibedakan menjadi filter standar (OEM atau setara OEM) dan filter performa yang dapat dibersihkan (<em>reusable performance air filter</em>). Masing-masing memiliki karakteristik serta cara perawatan yang berbeda.
+    Umumnya, filter udara terbagi jadi dua: filter standar (OEM atau setara) dan filter performa (bisa dicuci dan dipakai ulang). Masing-masing punya karakteristik dan cara perawatan yang berbeda.
     </p>
 
     <h4>1. Filter Standar (OEM atau Aftermarket Setara OEM)</h4>
     
     <p>
-    Filter standar merupakan jenis filter yang paling umum digunakan pada kendaraan produksi massal. Media penyaringnya biasanya menggunakan kertas atau serat sintetis dan dirancang untuk penggunaan harian. Setelah mencapai batas masa pakainya, filter diganti dengan unit yang baru.
+    Filter standar ini biasanya digunakan di mobil-mobil kebanyakan. Bahan penyaringnya dari kertas atau serat sintetis khusus. Kalau masa pakainya habis, langsung ganti baru—nggak perlu dibersihin. Ada yang asli (OEM), ada juga yang aftermarket tapi standarnya sama.
     </p>
     
-    <p>
-    Filter jenis ini tersedia sebagai suku cadang asli pabrikan (OEM) maupun produk aftermarket yang dibuat mengikuti spesifikasi kendaraan.
-    </p>
-
     <h4>2. Filter Performa (<em>Reusable Performance Air Filter</em>)</h4>
     
     <p>
-    Filter udara performa dirancang agar dapat dibersihkan dan digunakan kembali. Pada beberapa produk, media penyaring dilindungi oleh jaring logam atau rangka aluminium yang membantu menjaga bentuk filter selama proses penggunaan dan pembersihan.
+    Nah, filter performa ini bisa dicuci dan dipakai berulang kali. Banyak yang dilindungi kawat logam atau rangka aluminium biar lebih awet saat dibersihkan.
     </p>
     
     <p>
-    Di Indonesia, salah satu merek yang cukup dikenal adalah <strong>Ferrox</strong>. Selain itu terdapat pula berbagai merek internasional yang menawarkan konsep serupa dengan teknologi media penyaring yang berbeda-beda.
+    Di Indonesia, <strong>Ferrox</strong> termasuk merek yang terkenal, tapi masih banyak merek internasional lain. Ingat, cara membersihkan setiap merk bisa beda, selalu ikuti petunjuk produsen biar filter tetap efektif.
     </p>
     
-    <p>
-    Karena setiap produsen menggunakan material dan metode perawatan yang berbeda, proses pembersihan harus mengikuti petunjuk dari masing-masing produsen agar kemampuan penyaringan tetap optimal.
-    </p>
-
     <table>
 
     <thead>
@@ -393,11 +381,11 @@ export const filterUdaraMobilArticle: Article = {
     <h2 id="kesimpulan">Kesimpulan</h2>
 
     <p>
-    Filter udara merupakan komponen sederhana, tetapi memiliki peran yang sangat penting dalam sistem Air Intake. Sebagai garis pertahanan pertama, filter udara membantu menyaring debu dan partikel dari udara luar sebelum udara tersebut mencapai sensor MAF, throttle body, intake manifold, hingga ruang bakar.
+    Jadi, filter udara memang simpel, tapi perannya vital banget buat mesin. Dia jadi penjaga utama, mencegah debu dan partikel kotor masuk jauh ke dalam sistem Air Intake dan ruang bakar.
     </p>
     
     <p>
-    Dengan menjaga kualitas udara yang masuk ke mesin, filter udara tidak hanya membantu proses pembakaran berlangsung dengan baik, tetapi juga membantu menjaga kebersihan dan umur pakai komponen-komponen lain dalam sistem Air Intake. Oleh karena itu, pemeriksaan dan penggantian filter udara secara berkala merupakan bagian penting dari perawatan kendaraan.
+    Menjaga filter udara tetap bersih nggak cuma bikin pembakaran lebih optimal, tapi juga bantu umur pakai komponen mesin jadi lebih panjang. Makanya, jangan lupa periksa dan ganti filter udara secara rutin, biar performa mobil tetap prima.
     </p>
 
     `,
